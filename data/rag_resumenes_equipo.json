@@ -1,0 +1,191 @@
+[
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§1.1",
+  "version": "Equipo 2026",
+  "text": "Niveles de Emergencia y Respuesta: Nivel 1 (Emergencia menor resuelta con recursos locales de guardia); Nivel 2 (Emergencia moderada que supera la capacidad de una sola entidad y activa el Consejo Municipal de Gestión del Riesgo); Nivel 3 (Desastre mayor o calamidad pública que requiere apoyo departamental o nacional).",
+  "tema": "EMRE Manizales - Documento Principal"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§1.2",
+  "version": "Equipo 2026",
+  "text": "Activación del Puesto de Mando Unificado (PMU): El PMU se activa ante incidentes de Nivel 2 o superior bajo el liderazgo de la Unidad de Gestión del Riesgo (UGR) y el Alcalde. Coordina la toma de decisiones interinstitucionales, priorización de recursos y vocería oficial ante medios.",
+  "tema": "EMRE Manizales - Documento Principal"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§1.3",
+  "version": "Equipo 2026",
+  "text": "Declaratoria de Calamidad Pública Municipal: El Alcalde de Manizales, previo concepto favorable del Consejo Municipal de Gestión del Riesgo de Desastres, declara la calamidad pública cuando los daños superan la capacidad operativa y presupuestal ordinaria del municipio, permitiendo contratación de urgencia manifiesta y movilización extraordinaria de fondos.",
+  "tema": "EMRE Manizales - Documento Principal"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§1.4",
+  "version": "Equipo 2026",
+  "text": "Red de Comunicaciones y Enlace Operativo: Los organismos de socorro y entidades de servicios públicos deben mantener enlace radial permanente en la banda VHF asignada a emergencias. En caso de colapso de redes celulares o internet, la comunicación se efectúa a través de las repetidoras del Cerro Manizales y Cerro de Oro con protocolos de mensajes breves.",
+  "tema": "EMRE Manizales - Documento Principal"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§1.5",
+  "version": "Equipo 2026",
+  "text": "Líneas de Acción Estratégicas: La EMRE organiza la respuesta en cuatro funciones esenciales: Función 1 (Coordinación y gestión de la información); Función 2 (Búsqueda, rescate y extinción de incendios); Función 3 (Salud y atención prehospitalaria); Función 4 (Servicios básicos y logística humanitaria).",
+  "tema": "EMRE Manizales - Documento Principal"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.1",
+  "version": "Equipo 2026",
+  "text": "Policía Nacional - Seguridad y Orden Público: Responsable de garantizar la seguridad perimetral en la zona de desastre, acordonamiento del área crítica, control de acceso vehicular y peatonal, prevención de saqueos en viviendas evacuadas y protección del personal de rescate y convoyes humanitarios.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.2",
+  "version": "Equipo 2026",
+  "text": "Ejército Nacional - Batallón Ayacucho / UTAC: Apoyo en operaciones de búsqueda y rescate, seguridad perimetral en segundo anillo, movilización de maquinaria pesada, transporte logístico de gran volumen y establecimiento de campamentos base para socorristas.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.3",
+  "version": "Equipo 2026",
+  "text": "Secretaría de Movilidad - Tránsito y Corredores de Emergencia: Responsable del cierre preventivo de vías afectadas, desvíos de tráfico particular y apertura obligatoria de corredores de emergencia libres de congestión para el paso rápido de ambulancias y máquinas de bomberos hacia centros asistenciales.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.4",
+  "version": "Equipo 2026",
+  "text": "Cuerpo Oficial de Bomberos - Búsqueda, Rescate y Extinción: Entidad líder operativa en búsqueda y rescate de personas atrapadas en estructuras colapsadas (grupo USAR), extinción de incendios estructurales y vehiculares, rescate en espacios confinados e incidentes con riesgo inminente de fuego o atrapamiento.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.5",
+  "version": "Equipo 2026",
+  "text": "Cuerpo Oficial de Bomberos - Materiales Peligrosos (HazMat): Unidad especializada para el control, contención y descontaminación de derrames químicos, sustancias tóxicas o fugas inflamables industriales en el perímetro urbano o rural de Manizales.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.6",
+  "version": "Equipo 2026",
+  "text": "Cruz Roja Colombiana - Salud y Asistencia Humanitaria: Coordinación y prestación de atención prehospitalaria (APH), primeros auxilios en sitio, apoyo psicosocial a víctimas y familiares, restablecimiento de contactos familiares (RCF) y administración de centros de acopio de donaciones humanitarias.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.7",
+  "version": "Equipo 2026",
+  "text": "Defensa Civil Colombiana - Albergues y Logística: Montaje y operación de albergues y alojamientos temporales para familias evacuadas, censo preliminar mediante formulario EDAN (Evaluación de Daños y Análisis de Necesidades), apoyo en búsqueda y rescate agreste y distribución de kits de ayuda alimentaria y de aseo.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.8",
+  "version": "Equipo 2026",
+  "text": "Aguas de Manizales - Acueducto y Saneamiento: Aislamiento y reparación de tuberías matrices rotas, drenaje de zonas inundadas y garantía de suministro alternativo de agua potable mediante carrotanques en barrios incomunicados, albergues temporales y centros hospitalarios.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.9",
+  "version": "Equipo 2026",
+  "text": "EFIGAS - Redes de Gas Combustible: Detección y control de fugas en redes matrices y acometidas domiciliarias de gas natural. Suspensión inmediata y corte del suministro en sectores con colapso estructural, deslizamiento o incendio para evitar explosiones masivas.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.10",
+  "version": "Equipo 2026",
+  "text": "CHEC - Energía Eléctrica: Desenergización y aislamiento preventivo de líneas de alta y media tensión caídas o expuestas en zonas de siniestro. Reposición de circuitos de alumbrado público y suministro eléctrico prioritario a puestos de socorro y hospitales.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.11",
+  "version": "Equipo 2026",
+  "text": "CORPOCALDAS - Evaluación Geológica y Laderas: Evaluación técnica geotécnica de estabilidad de taludes, laderas y cuencas hidrográficas ante deslizamientos o avenidas torrenciales. Emisión de conceptos vinculantes de evacuación preventiva por riesgo geológico.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.12",
+  "version": "Equipo 2026",
+  "text": "Secretaría de Salud / ASSBASALUD - Red de Urgencias: Coordinación del Centro Regulador de Urgencias y Emergencias (CRUE), distribución de pacientes según capacidad hospitalaria, activación de bancos de sangre y red de ambulancias para atención médica de urgencia.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.13",
+  "version": "Equipo 2026",
+  "text": "Secretaría de Infraestructura - Maquinaria y Vías: Despliegue de maquinaria amarilla (retroexcavadoras, cargadores, volquetas) para remoción masiva de escombros, rocas y tierra en vías estratégicas, despeje de cauces colmatados y rehabilitación de puentes y pasos viales.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.14",
+  "version": "Equipo 2026",
+  "text": "EMAS - Gestión de Residuos: Recolección, cargue y transporte de escombros no contaminados y residuos sólidos generados por emergencias hacia los sitios autorizados de disposición final, evitando focos de insalubridad pública.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§2.15",
+  "version": "Equipo 2026",
+  "text": "CTI / Policía Judicial / Medicina Legal - Manejo de Cadáveres: Levantamiento técnico de personas fallecidas en la escena del desastre, cadena de custodia, identificación forense, entrega a familiares y apoyo legal en coordinación con el sector salud.",
+  "tema": "EMRE Manizales - Responsabilidades Institucionales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§3.1",
+  "version": "Equipo 2026",
+  "text": "Protocolo USAR - Rescate en Estructuras Colapsadas: Antes de ingresar a una edificación colapsada se debe realizar evaluación de estabilidad estructural, apuntalamiento rápido, corte de suministros de gas y electricidad y marcaje INSARAG en accesos. El ingreso se realiza en binomios con equipo de protección y comunicación por cuerda o radio.",
+  "tema": "Protocolos Operativos de Emergencia Manizales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§3.2",
+  "version": "Equipo 2026",
+  "text": "Protocolo de Emergencia por Fugas de Gas e Incendios: Ante sospecha o reporte de fuga de gas se prohíbe el uso de fuentes de ignición, celulares no intrínsecos o encendido de motores en un radio de 100 metros. Evacuación inmediata en dirección contraria al viento y coordinación con EFIGAS para cierre de válvulas maestras de sector.",
+  "tema": "Protocolos Operativos de Emergencia Manizales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§3.3",
+  "version": "Equipo 2026",
+  "text": "Protocolo para Deslizamientos de Tierra y Flujos de Lodo: Detección temprana de grietas en corona de talud o turbiedad súbita en cauces activa alarma sonora comunitaria y evacuación inmediata hacia zonas altas. No se permite maquinaria pesada al pie de la ladera inestable sin monitoreo geológico permanente de CORPOCALDAS.",
+  "tema": "Protocolos Operativos de Emergencia Manizales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§3.4",
+  "version": "Equipo 2026",
+  "text": "Protocolo de Rescate Vertical y Agreste: Maniobras de descenso y ascenso con cuerdas, camillas canastilla y anclajes certificados en laderas de alta pendiente o cañadas de difícil acceso. Requiere personal entrenado de Bomberos o Defensa Civil con sistemas de ventaja mecánica y freno redundante.",
+  "tema": "Protocolos Operativos de Emergencia Manizales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§3.5",
+  "version": "Equipo 2026",
+  "text": "Protocolo de Evacuación Preventiva y Alojamientos Temporales: La evacuación se dirige hacia los Puntos de Encuentro Comunitarios señalizados en cada comuna. En albergues temporales se debe garantizar separación de núcleos familiares, agua segura, raciones nutricionales básicas y censo unificado EDAN bajo control de la Defensa Civil y Cruz Roja.",
+  "tema": "Protocolos Operativos de Emergencia Manizales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§3.6",
+  "version": "Equipo 2026",
+  "text": "Protocolo de Triage Extrahospitalario (START): En incidentes con múltiples víctimas se aplica el método START clasificando en menos de 60 segundos por paciente: Rojo (prioridad inmediata para estabilización y traslado urgente), Amarillo (atención demorada), Verde (lesiones leves o ambulatorios), Negro (fallecidos o lesiones incompatibles con la vida).",
+  "tema": "Protocolos Operativos de Emergencia Manizales"
+ },
+ {
+  "document": "Resumen operativo del equipo (no oficial)",
+  "section": "§3.7",
+  "version": "Equipo 2026",
+  "text": "Protocolo de Radiocomunicación de Respaldo VHF: En ausencia de telecomunicaciones comerciales, los nodos de comando y móviles operativos operan en la frecuencia simplex municipal 148.550 MHz. Las transmisiones deben limitarse al formato 'Quién llama a quién, ubicación, situación y requerimiento puntual'.",
+  "tema": "Protocolos Operativos de Emergencia Manizales"
+ }
+]

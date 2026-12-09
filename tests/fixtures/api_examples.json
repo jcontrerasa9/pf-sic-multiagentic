@@ -1,0 +1,609 @@
+{
+  "description": "Ejemplos de la API HTTP del nodo: peticiones y respuestas válidas y casos que deben rechazarse. Sirven de simulación para la PWA y el tablero.",
+  "valid": [
+    {
+      "schema": "Health",
+      "route": "GET /api/health",
+      "body": {
+        "version": "0.1.0"
+      }
+    },
+    {
+      "schema": "ReportRequest",
+      "route": "POST /api/reports",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 7,
+        "incident": "colapso",
+        "people": "de_2_a_5",
+        "signals": [
+          "atrapados",
+          "observacion_directa"
+        ],
+        "geohash": "d2fkcdc",
+        "text": "Se cayó la casa del frente, hay 3 atrapados en el primer piso"
+      }
+    },
+    {
+      "schema": "AnswerRequest",
+      "route": "POST /api/answers",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 10,
+        "question_id": "#12",
+        "answer": "si"
+      }
+    },
+    {
+      "schema": "AnswerRequest",
+      "route": "POST /api/answers (opción)",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 11,
+        "question_id": "#14",
+        "answer": "opcion",
+        "option": 2
+      }
+    },
+    {
+      "schema": "MessageAck",
+      "route": "POST /api/reports → 200",
+      "body": {
+        "report_id": "a1b2c3d4-7",
+        "status": "recibido",
+        "duplicate": false
+      }
+    },
+    {
+      "schema": "ApiError",
+      "route": "POST /api/reports → 400",
+      "body": {
+        "error": "petición inválida: incident Value error, 'tsunami' no es válido; opciones: atrapados, colapso, incendio, fuga_gas, herido, via_bloqueada, otro"
+      }
+    },
+    {
+      "schema": "IncidentList",
+      "route": "GET /api/incidents",
+      "body": {
+        "incidents": [
+          {
+            "incident_id": "a1b2c3d4-7",
+            "level": 4,
+            "incident": 1,
+            "title": "Colapso con 3 atrapados",
+            "location": {
+              "geohash": "d2fkcdc",
+              "radius_m": 150,
+              "label": "El Cable"
+            },
+            "confidence": 0.94,
+            "rumor": false,
+            "verify_now": false,
+            "risk_warning": "Fuga de gas y cables caídos reportados. No ingresar ambulancia estándar sin que HazMat asegure la escena.",
+            "suggestion": "Bomberos Manizales (2 unidades libres)",
+            "message": "Colapso en El Cable, 3 atrapados en primer piso, precaución por fuga de gas.",
+            "status": "pendiente",
+            "ficha_id": "#31",
+            "report_count": 4,
+            "alerta": "ALERTA DE OLVIDO: Incidente a1b2c3d4-7 de urgencia critica lleva 6 min sin despacho aprobado.",
+            "received_at": 1794573600.0,
+            "updated_at": 1794573840.0
+          },
+          {
+            "incident_id": "0000002a-2",
+            "level": 3,
+            "incident": 3,
+            "title": "Posible fuga de gas",
+            "location": {
+              "barrio": 17,
+              "radius_m": 600,
+              "label": "Chipre"
+            },
+            "confidence": 0.12,
+            "rumor": true,
+            "verify_now": true,
+            "risk_warning": "Posible gas en la zona.",
+            "suggestion": null,
+            "message": null,
+            "status": "sin_ficha",
+            "ficha_id": null,
+            "report_count": 40,
+            "alerta": null,
+            "received_at": 1794573000.0,
+            "updated_at": 1794573900.0
+          }
+        ]
+      }
+    },
+    {
+      "schema": "IncidentDetail",
+      "route": "GET /api/incidents/a1b2c3d4-7",
+      "body": {
+        "incident_id": "a1b2c3d4-7",
+        "level": 4,
+        "incident": 1,
+        "title": "Colapso con 3 atrapados",
+        "location": {
+          "geohash": "d2fkcdc",
+          "radius_m": 150,
+          "label": "El Cable"
+        },
+        "confidence": 0.94,
+        "rumor": false,
+        "verify_now": false,
+        "risk_warning": "Fuga de gas y cables caídos reportados. No ingresar ambulancia estándar sin que HazMat asegure la escena.",
+        "suggestion": "Bomberos Manizales (2 unidades libres)",
+        "message": "Colapso en El Cable, 3 atrapados en primer piso, precaución por fuga de gas.",
+        "status": "pendiente",
+        "ficha_id": "#31",
+        "report_count": 4,
+        "alerta": null,
+        "received_at": 1794573600.0,
+        "updated_at": 1794573840.0,
+        "report_ids": [
+          "a1b2c3d4-7",
+          "0000beef-3",
+          "0000cafe-1",
+          "00000001-9"
+        ],
+        "rules": [
+          "atrapados → crítica"
+        ],
+        "probabilities": {
+          "critica": 0.81,
+          "alta": 0.15,
+          "media": 0.03,
+          "baja": 0.01
+        },
+        "sources": [
+          "ciudadano directo",
+          "ciudadano directo",
+          "ciudadano directo",
+          "radio directo"
+        ],
+        "contradictions": [],
+        "citations": [
+          {
+            "document": "EMRE Manizales",
+            "section": "4.2 Colapso estructural",
+            "version": "ejemplo",
+            "is_example": true
+          }
+        ],
+        "steps": [
+          {
+            "agent": "triaje",
+            "detail": "reglas: piso crítica por atrapados"
+          },
+          {
+            "agent": "coordinacion",
+            "detail": "matriz EMRE: Bomberos; riesgo de gas en escena"
+          }
+        ]
+      }
+    },
+    {
+      "schema": "IncidentTrace",
+      "route": "GET /api/incidents/a1b2c3d4-7/trace",
+      "body": {
+        "incident_id": "a1b2c3d4-7",
+        "level": 4,
+        "title": "Se cayó la casa",
+        "status": "aprobada",
+        "entries": [
+          {
+            "at": 1794573600.0,
+            "event_id": "#1",
+            "type": "reporte",
+            "actor": "ciudadano",
+            "summary": "reporte a1b2c3d4-7 desde la PWA",
+            "details": [
+              "«se cayó la casa, hay gente atrapada y huele a gas»",
+              "señales: atrapados"
+            ],
+            "refs": []
+          },
+          {
+            "at": 1794573600.0,
+            "event_id": "#2",
+            "type": "reporte_normalizado",
+            "actor": "recepcion",
+            "summary": "normalizó a1b2c3d4-7: colapso, personas sin saber, lo vio",
+            "details": [
+              "señales vitales: atrapados",
+              "riesgos: gas",
+              "no se sabe: people (no se inventa)"
+            ],
+            "refs": [
+              "#1"
+            ]
+          },
+          {
+            "at": 1794573600.0,
+            "event_id": "#3",
+            "type": "urgencia_estimada",
+            "actor": "triaje",
+            "summary": "reglas: nivel critica (piso critica)",
+            "details": [
+              "regla: atrapados → crítica"
+            ],
+            "refs": [
+              "#2"
+            ]
+          },
+          {
+            "at": 1794573600.0,
+            "event_id": "#4",
+            "type": "incidente_agrupado",
+            "actor": "correlacion",
+            "summary": "agrupó 1 reporte(s): vínculo nuevo, confianza 0.60",
+            "details": [],
+            "refs": [
+              "#2"
+            ]
+          },
+          {
+            "at": 1794573600.0,
+            "event_id": "#5",
+            "type": "ficha",
+            "actor": "coordinacion",
+            "summary": "ficha para Cuerpo Oficial de Bomberos (plantilla, sin LLM)",
+            "details": [
+              "mensaje: Colapso estructural en Chipre, cantidad de personas desconocida. Despachar con HazMat por el riesgo en la escena."
+            ],
+            "refs": [
+              "#4"
+            ]
+          },
+          {
+            "at": 1794573660.0,
+            "event_id": "#7",
+            "type": "decision",
+            "actor": "comandante",
+            "summary": "cmd-1: aprobar la ficha",
+            "details": [],
+            "refs": [
+              "#5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "schema": "DecisionRequest",
+      "route": "POST /api/decisions",
+      "body": {
+        "ficha_id": "#31",
+        "action": "aprobar",
+        "operator": "comandante-1"
+      }
+    },
+    {
+      "schema": "DecisionRequest",
+      "route": "POST /api/decisions",
+      "body": {
+        "ficha_id": "#31",
+        "action": "editar",
+        "edited_message": "Colapso en El Cable, 3 atrapados. Esperar a HazMat.",
+        "operator": "comandante-1"
+      }
+    },
+    {
+      "schema": "DecisionAck",
+      "route": "POST /api/decisions → 201",
+      "body": {
+        "event_id": "#58"
+      }
+    },
+    {
+      "schema": "QuestionList",
+      "route": "GET /api/questions/a1b2c3d4",
+      "body": {
+        "questions": [
+          {
+            "question_id": "#9",
+            "report_id": "a1b2c3d4-7",
+            "text": "¿Huele a gas o hay cables caídos?",
+            "kind": "si_no",
+            "options": []
+          },
+          {
+            "question_id": "#14",
+            "report_id": "a1b2c3d4-8",
+            "text": "¿Cuántas personas hay?",
+            "kind": "opciones",
+            "options": [
+              "1",
+              "2 a 5",
+              "6 a 20",
+              "Más de 20"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "schema": "RadioAck",
+      "route": "POST /api/radio → 200",
+      "body": {
+        "audio_id": "7c120c39db3eba4d",
+        "status": "transcrito",
+        "transcription_id": "#12",
+        "text": "Central, estamos en el sitio, incendio en la 23 del Centro. Nos comentan que hay gente atrapada en El Cable. Cambio.",
+        "duplicate": false
+      }
+    },
+    {
+      "schema": "RadioAck",
+      "route": "POST /api/radio → 200 (pendiente)",
+      "body": {
+        "audio_id": "0b5d7e9a11c2f3a4",
+        "status": "pendiente",
+        "note": "no hay transcriptor: el operador escribe el texto"
+      }
+    },
+    {
+      "schema": "TranscriptionRequest",
+      "route": "POST /api/radio/0b5d7e9a11c2f3a4/transcription",
+      "body": {
+        "text": "Central, estamos en Milán, colapso con una persona atrapada. Cambio.",
+        "operator": "comandante-1"
+      }
+    },
+    {
+      "schema": "RadioList",
+      "route": "GET /api/radio",
+      "body": {
+        "clips": [
+          {
+            "audio_id": "7c120c39db3eba4d",
+            "status": "transcrito",
+            "received_at": 1794573600.0,
+            "has_audio": true,
+            "name": "clip_incendio_centro_atrapados_cable",
+            "transcription_id": "#12",
+            "text": "Central, estamos en el sitio, incendio en la 23 del Centro. Nos comentan que hay gente atrapada en El Cable. Cambio.",
+            "source": "whisper",
+            "model": "faster-whisper/small-int8",
+            "confidence": 0.79,
+            "duration_s": 8.4,
+            "corrections": 0,
+            "report_ids": [
+              "6a1f04c2-1",
+              "6a1f04c2-2"
+            ],
+            "split_by": "reglas"
+          },
+          {
+            "audio_id": "0b5d7e9a11c2f3a4",
+            "status": "pendiente",
+            "received_at": 1794573500.0,
+            "has_audio": true,
+            "note": "Whisper no reconoció palabras"
+          }
+        ]
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "traza_con_actor_desconocido",
+      "schema": "IncidentTrace",
+      "body": {
+        "incident_id": "a1b2c3d4-7",
+        "level": 4,
+        "title": "Colapso",
+        "status": "pendiente",
+        "entries": [
+          {
+            "at": 1794573600.0,
+            "event_id": "#1",
+            "type": "reporte",
+            "actor": "satelite",
+            "summary": "reporte"
+          }
+        ]
+      }
+    },
+    {
+      "name": "reporte_incidente_desconocido",
+      "schema": "ReportRequest",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 7,
+        "incident": "tsunami",
+        "barrio": "Chipre"
+      }
+    },
+    {
+      "name": "reporte_senal_de_transporte",
+      "schema": "ReportRequest",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 7,
+        "incident": "colapso",
+        "signals": [
+          "gps"
+        ],
+        "barrio": "Chipre"
+      }
+    },
+    {
+      "name": "reporte_con_geohash_y_barrio",
+      "schema": "ReportRequest",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 7,
+        "incident": "colapso",
+        "geohash": "d2fkcdc",
+        "barrio": "Chipre"
+      }
+    },
+    {
+      "name": "reporte_sin_ubicacion",
+      "schema": "ReportRequest",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 7,
+        "incident": "colapso"
+      }
+    },
+    {
+      "name": "reporte_dispositivo_mal_formado",
+      "schema": "ReportRequest",
+      "body": {
+        "device_id": "1234",
+        "seq": 7,
+        "incident": "colapso",
+        "barrio": "Chipre"
+      }
+    },
+    {
+      "name": "respuesta_opcion_sin_numero",
+      "schema": "AnswerRequest",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 10,
+        "question_id": "#12",
+        "answer": "opcion"
+      }
+    },
+    {
+      "name": "respuesta_si_con_texto",
+      "schema": "AnswerRequest",
+      "body": {
+        "device_id": "a1b2c3d4",
+        "seq": 10,
+        "question_id": "#12",
+        "answer": "si",
+        "text": "sí"
+      }
+    },
+    {
+      "name": "editar_sin_mensaje",
+      "schema": "DecisionRequest",
+      "body": {
+        "ficha_id": "#31",
+        "action": "editar",
+        "operator": "comandante-1"
+      }
+    },
+    {
+      "name": "accion_desconocida",
+      "schema": "DecisionRequest",
+      "body": {
+        "ficha_id": "#31",
+        "action": "borrar",
+        "operator": "comandante-1"
+      }
+    },
+    {
+      "name": "ficha_id_mal_formado",
+      "schema": "DecisionRequest",
+      "body": {
+        "ficha_id": "31",
+        "action": "aprobar",
+        "operator": "comandante-1"
+      }
+    },
+    {
+      "name": "ubicacion_con_geohash_y_barrio",
+      "schema": "IncidentList",
+      "body": {
+        "incidents": [
+          {
+            "incident_id": "a1b2c3d4-7",
+            "level": 4,
+            "incident": 1,
+            "title": "Colapso con 3 atrapados",
+            "location": {
+              "geohash": "d2fkcdc",
+              "barrio": 3,
+              "radius_m": 150
+            },
+            "confidence": 0.94,
+            "rumor": false,
+            "verify_now": false,
+            "risk_warning": "Fuga de gas y cables caídos reportados. No ingresar ambulancia estándar sin que HazMat asegure la escena.",
+            "suggestion": "Bomberos Manizales (2 unidades libres)",
+            "message": "Colapso en El Cable, 3 atrapados en primer piso, precaución por fuga de gas.",
+            "status": "pendiente",
+            "ficha_id": "#31",
+            "report_count": 4,
+            "received_at": 1794573600.0,
+            "updated_at": 1794573840.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "urgencia_fuera_de_rango",
+      "schema": "IncidentList",
+      "body": {
+        "incidents": [
+          {
+            "incident_id": "a1b2c3d4-7",
+            "level": 5,
+            "incident": 1,
+            "title": "Colapso con 3 atrapados",
+            "location": {
+              "geohash": "d2fkcdc",
+              "radius_m": 150,
+              "label": "El Cable"
+            },
+            "confidence": 0.94,
+            "rumor": false,
+            "verify_now": false,
+            "risk_warning": "Fuga de gas y cables caídos reportados. No ingresar ambulancia estándar sin que HazMat asegure la escena.",
+            "suggestion": "Bomberos Manizales (2 unidades libres)",
+            "message": "Colapso en El Cable, 3 atrapados en primer piso, precaución por fuga de gas.",
+            "status": "pendiente",
+            "ficha_id": "#31",
+            "report_count": 4,
+            "received_at": 1794573600.0,
+            "updated_at": 1794573840.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "campo_desconocido",
+      "schema": "Health",
+      "body": {
+        "version": "0.1.0",
+        "extra": 1
+      }
+    },
+    {
+      "name": "radio_audio_id_mal_formado",
+      "schema": "RadioAck",
+      "body": {
+        "audio_id": "clip-03",
+        "status": "transcrito"
+      }
+    },
+    {
+      "name": "radio_estado_desconocido",
+      "schema": "RadioAck",
+      "body": {
+        "audio_id": "7c120c39db3eba4d",
+        "status": "listo"
+      }
+    },
+    {
+      "name": "transcripcion_sin_texto",
+      "schema": "TranscriptionRequest",
+      "body": {
+        "text": "",
+        "operator": "comandante-1"
+      }
+    },
+    {
+      "name": "transcripcion_sin_operador",
+      "schema": "TranscriptionRequest",
+      "body": {
+        "text": "incendio en Chipre"
+      }
+    }
+  ]
+}

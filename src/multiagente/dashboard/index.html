@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema multiagente de atención de emergencias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema multiagente de atención de emergencias</h1>
+    <p>Recibe reportes, los clasifica por urgencia, los agrupa en incidentes y prepara la ficha de
+      respuesta que aprueba una persona.</p>
+  </header>
+  <p id="notice" class="notice" role="status" aria-live="polite"></p>
+
+  <main>
+    <section class="panel" aria-labelledby="entrada">
+      <h2 id="entrada">1 · Entrada</h2>
+      <div class="tabs" role="tablist">
+        <button role="tab" class="tab active" data-tab="report-tab" aria-selected="true">Reporte de un ciudadano</button>
+        <button role="tab" class="tab" data-tab="radio-tab" aria-selected="false">Radio VHF</button>
+      </div>
+
+      <div id="report-tab" class="tab-body">
+        <div class="examples">
+          <span class="muted">Probar con un ejemplo:</span>
+          <div id="examples"></div>
+        </div>
+        <form id="report-form">
+          <label>¿Qué está pasando? Cuéntalo con tus palabras
+            <textarea id="text" rows="3" maxlength="500"
+              placeholder="Se cayó la casa de la esquina y hay gente adentro"></textarea>
+          </label>
+          <div class="row">
+            <label>¿Qué tipo de emergencia? <select id="incident"></select></label>
+            <label>¿Dónde? <select id="barrio"></select></label>
+          </div>
+          <label>¿Cuántas personas están afectadas? <select id="people"></select></label>
+          <div id="questions"></div>
+          <fieldset class="choice">
+            <legend>¿Cómo lo sabe?</legend>
+            <div id="observation"></div>
+          </fieldset>
+          <button type="submit" class="primary">Enviar a los agentes</button>
+        </form>
+      </div>
+
+      <div id="radio-tab" class="tab-body" hidden>
+        <p class="muted">Un clip de radio de los rescatistas se transcribe con Whisper y el agente de
+          recepción lo separa en un reporte por suceso. Si no se entiende, escribe su texto.</p>
+        <label class="file">Subir un clip de audio
+          <input id="radio-file" type="file" accept="audio/*">
+        </label>
+        <div id="radio-list"></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="incidentes">
+      <h2 id="incidentes">2 · Incidentes</h2>
+      <div class="tabs filter" role="tablist">
+        <button class="tab active" data-filter="por_decidir">Por atender <span id="count-open"></span></button>
+        <button class="tab" data-filter="todos">Todos <span id="count-all"></span></button>
+      </div>
+      <div id="incidents" class="list"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="detalle">
+      <h2 id="detalle">3 · Detalle y decisión</h2>
+      <div id="detail"></div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
